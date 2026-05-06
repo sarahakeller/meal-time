@@ -1,0 +1,94 @@
+body {
+  padding-top: 100px; /* prevents content hiding behind navbar */
+}
+
+/* HEADINGS */
+h1 {
+  color: green;
+  font-family: "Titan One", sans-serif;
+  font-weight: 200;
+  font-size: 90px;
+  text-align: center;
+}
+
+h2 {
+  color: #341C02;
+  font-family: "Inter", sans-serif;
+  background-color: rgba(177, 252, 153, 0.5);
+  border-radius: 12px;
+  border: 2px solid #2ecc71;
+  font-size: 45px;
+  text-align: center;
+  margin: 25px;
+}
+
+h3 {
+  color: #341C02;
+}
+
+/* PARAGRAPHS */
+p {
+  font-family: "Inter", sans-serif;
+}
+
+/* MEALPLAN LIST CENTERING */
+#Mealplan ul {
+  list-style-position: inside;
+  padding-left: 0;
+  text-align: center;
+}
+
+/* BUTTON HOVER EFFECT */
+.btn-success:hover {
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+/* BOOTSTRAP OVERRIDE (optional) */
+.bg-primary {
+  background-color: #006400;
+}
+
+/* SECTION SPACING */
+section {
+  padding: 80px 0;
+}
+
+/* IMAGES */
+.food-img {
+  border: 4px solid #2ecc71;
+  border-radius: 16px;
+  padding: 6px;
+  background-color: #eaffea;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+/* CAROUSEL IMAGES */
+.carousel-item img {
+  height: 600px;
+  width: 600px;
+  object-fit: cover;
+  border: 4px solid #2ecc71;
+  border-radius: 20px;
+  padding: 6px;
+  background-color: #eaffea;
+  display: block;
+  margin: 0 auto;
+}
+
+/* HERO SECTION BACKGROUND */
+#hero {
+  background-image: linear-gradient(
+      rgba(0,0,0,0.2),
+      rgba(0,0,0,0.2)
+    ),
+    url("images/banner2.png");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  padding: 140px 20px;
+  text-align: center;
+}

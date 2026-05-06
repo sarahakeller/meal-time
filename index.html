@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- AI USE DISCLOSURE
+- used CHATGPT asked for can you put fun green borders around these images with rounded corners, under grocery list
+
+- in css used CHATGPT to ask how to make background text color more see through and less harsh 
+- asked CHATGPT to make the buttons more interactive and they added a hover effect 
+- asked CHAT GPT to make images centered in groceries section when everything else was already centered 
+
+--> 
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description" content="YOUR DESCRIPTION HERE">
+        <meta name="author" content="YOUR AUTHOR NAME HERE">
+        <title>Mealime- Meals for dorms</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+   
+   <!-- Bootstrap v5.3.8 -->
+   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">     
+   <!-- END LOADING BOOTSTRAP CSS -->
+
+      
+    <!-- Custom styles -->
+    <link href="style.css" rel="stylesheet">
+
+    </head>
+    <body id="page-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top" id="mainNav">
+            <div class="container px-2">
+                <a class="navbar-brand" href="#page-top">Mealime</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <!-- The hrefs here must match the ID attribute of the corresponding divs/containers -->
+                        <li class="nav-item"><a class="nav-link" href="#Mealplan">Meal Time</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#groceries">Groceries</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#favorites">Favorites</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Header-->
+
+            <header id="hero"> 
+            <div class="container px-5 text-center">
+                <h1 class="display-2 fw-bold">Welcome to Meal Time</h1>
+                <p class="lead">Meal Time creates simple, satisfying meals you can make with just a microwave and a mini fridge.</p>
+                <a class="btn btn-lg btn-success" href="#Mealplan">Start With Meal Time</a>
+            </div>
+        </header>
+ <!-- start of carousel-->
+ <div class="container mt-5">
+  <div id="carouselExampleCaptions" class="carousel slide"> 
+
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="images/pbwrap.png" class="d-block w-100" alt="peanut butter and banana wrap">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h2>Peanut Butter and Banana Wrap</h2>
+
+                   
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="images/yogurt.png" class="d-block w-100" alt="yogurt bowl with berries">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h2>Yogurt Bowl</h2>
+                    
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="images/quesadilla.png" class="d-block w-100" alt="quesadilla with a side of rice">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h2>Microwave Quesadilla</h2>
+                   
+                  </div>
+              
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+
+           </div>
+</div>
+
+        <section id="Mealplan">
+            <div class="container px-4">
+                <div class="row gx-4 justify-content-center">
+                    <div class="col-lg-8">
+                        <h2>Meal Time</h2>
+                        <p class="lead">Meal Time is a meal planning app created by Meal Lime in efforts to help college students specifically living in dorms or kitchens with limited space. No stove? No problem. Meal Time creates simple, satisfying meals you can make with just a microwave and a mini fridge. </p>
+                        <ul>
+                            <li>Microwave-only and no-cook recipe options</li>
+                            <li>Meals Ready in under 10 minutes</li>
+                            <li>Step-by-step instructions</li>
+                            <li>Minimal Ingredients per recipe</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services section-->
+      <section class="bg-light" id="groceries">
+  <div class="container px-4">
+    <div class="row gx-4 justify-content-center">
+      
+      <div class="col-lg-8 img-center text-center mx-auto">
+
+        <h2>Groceries</h2>
+
+        <p class="lead">See your grocery list below for easy shopping!</p>
+
+        <h3>Overnight Oats</h3>
+        <a href="images/overnight-oats-600.png" target="_blank">
+          <img class="food-img" src="images/overnight-oats-200.png" alt="overnight oats">
+        </a><div> 
+
+        <label><input type="checkbox"> Oats</label><br>
+        <label><input type="checkbox"> Milk (or plant milk)</label><br>
+        <label><input type="checkbox"> Banana</label><br>
+        <label><input type="checkbox"> Peanut Butter</label><br>
+    </div>
+
+        <h3>Hummus Wrap</h3>
+        <div> <a href="images/hummus-wrap-600.png" target="_blank">
+          <img class="food-img" src="images/hummus-wrap-200.png" alt="hummus wrap">
+        </a>
+</div>
+        <label><input type="checkbox"> Tortillas</label><br>
+        <label><input type="checkbox"> Hummus</label><br>
+        <label><input type="checkbox"> Spinach or Lettuce</label><br>
+        <label><input type="checkbox"> Shredded Carrots</label><br>
+
+        <h3>Rice & Beans Bowl</h3>
+       <div>  <a href="images/rice-600.png" target="_blank">
+          <img class="food-img" src="images/rice-200.png" alt="rice and beans bowl">
+        </a>
+</div> 
+        <label><input type="checkbox"> Instant Rice (microwaveable)</label><br>
+        <label><input type="checkbox"> Canned Beans</label><br>
+        <label><input type="checkbox"> Shredded Cheese</label><br>
+        <label><input type="checkbox"> Salsa (optional)</label><br>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+        <!-- Contact section-->
+        <section id="favorites">
+            <div class="container px-4">
+                <div class="row gx-4 justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h2>Favorites</h2>
+                        
+                        <p> Save recipes you love so that you can cook them again, and again, and again... </p>
+                            <a class="btn btn-lg btn-success" href="https://www.mealime.com/recipes" target="blank">Visit Meal Lime</a>
+            <p> Meal Lime helps users eat healthier, save time, and reduce food waste. </p>
+                   </div>
+                </div>
+            </div>
+        </section>
+   <footer class="bg-success text-white mt-5 p-4">
+  <div class="container text-center">
+
+    
+
+    <img src="images/logo.png" alt="Mealime logo" class="food-img mb-3">
+
+   
+    <div>
+      <a href="#" class="text-white me-3 text-decoration-none">Home</a>
+      <a href="#groceries" class="text-white me-3 text-decoration-none">Groceries</a>
+      <a href="#favorites" class="text-white text-decoration-none">Favorites</a>
+    </div>
+
+  </div>
+</footer>
+
+  
+   <!-- LOAD BOOTSTRAP JAVASCRIPT - DO NOT DELETE -->
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- END LOADING BOOTSTRAP JAVASCRIPT -->
+        <!-- JAVASCRIPT THAT MAKES THE SCROLLING MAGIC HAPPEN - DO NOT DELETE -->
+       <script src="js/scripts.js"></script>
+        <!-- END LOADING JAVASCRIPT -->
+  
+
+
+ </body>
+</html>
+
+
+      
